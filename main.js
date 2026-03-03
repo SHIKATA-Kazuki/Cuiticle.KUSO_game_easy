@@ -196,7 +196,7 @@ window.onload = function() {
         
             isFinished = true;
         
-            var score = Math.floor((1 - tabako.scaleX) * 380 - 270);
+            var score = Math.floor((1 - tabako.scaleX) * 370 - 270);
             resultLabel.text = "Score : " + score + "/100";
         
             // 持ち手フェードアウト開始
@@ -318,4 +318,5 @@ window.onload = function() {
     };
 
     core.start();
+
 };
